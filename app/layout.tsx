@@ -75,11 +75,11 @@ export default function RootLayout({
               description:
                 "Barbearia especializada em cortes masculinos no Fazenda da Juta.",
               areaServed: "Fazenda da Juta e região",
-              telephone: "+55 11 99999-9999",
+              telephone: "+55 11 94041-0953",
               url: "https://andreiadocorte.vercel.app",
               sameAs: [
                 "https://instagram.com/andreiadocorte",
-                "https://wa.me/5511999999999",
+                "https://wa.me/5511940410953",
               ],
               openingHours: "Mo-Sa 09:00-19:00",
               priceRange: "$$",

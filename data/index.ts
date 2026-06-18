@@ -69,14 +69,6 @@ export const cuts: Cut[] = [
       "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=600&q=80",
     tag: "Estilo",
   },
-  {
-    id: 6,
-    name: "High Top Fade",
-    description: "Alto contraste com volume estruturado. Para quem quer se destacar.",
-    image:
-      "https://images.unsplash.com/photo-1634302086765-5399b04a5ff0?w=600&q=80",
-    tag: "Premium",
-  },
 ];
 
 export const testimonials: Testimonial[] = [
